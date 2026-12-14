@@ -1,27 +1,35 @@
 # Editor de campos Intelisis
 
-Aplica cambios configurados a campos de formularios Intelisis y produce copias editadas.
+Aplica cambios configurados a campos de formularios Intelisis y guarda copias.
 
-## Estado e historia
+## Requisitos
 
-Este repositorio conserva el código y el historial originales de **EditorDeCampos**. Para consultar la versión consolidada, mantenida y lista para ejecutar, visita la [edición actual de Editor de campos Intelisis](https://github.com/luisangeltech/HerramientasIntelisis/tree/master/EditorCamposIntelisis).
+- Node.js 18 o posterior.
+- npm.
 
-La colección mantiene la historia de esta herramienta separada de las demás y evita reescribir sus commits antiguos.
-
-## Ejecutar la versión actual
-
-Clona la colección general y sigue las instrucciones de su guía:
+## Instalación y uso
 
 ```bash
-git clone https://github.com/luisangeltech/HerramientasIntelisis.git
-cd HerramientasIntelisis
+git clone https://github.com/luisangeltech/EditorDeCampos.git
+cd EditorDeCampos
 npm install
-npm run editar:campos
+npm start
 ```
 
-La guía de la [colección completa](https://github.com/luisangeltech/HerramientasIntelisis#readme) documenta entradas, resultados y las demás herramientas. Los archivos de Testing/ se conservan como entradas; cada resultado se escribe en output/.
+También puedes ejecutar el comando con su nombre descriptivo:
 
-## Repositorio histórico
+`npm run editar:campos`
 
-- [Código e historial de EditorDeCampos](https://github.com/luisangeltech/EditorDeCampos)
-- [Versión actual ejecutable en HerramientasIntelisis](https://github.com/luisangeltech/HerramientasIntelisis/tree/master/EditorCamposIntelisis)
+Los archivos de entrada se encuentran en `src/EditorCamposIntelisis/Testing/`. Los resultados se escriben en `src/EditorCamposIntelisis/output/`; las entradas no se sobrescriben.
+
+## Pruebas
+
+```bash
+npm test
+```
+
+Las pruebas usan archivos temporales y verifican que los ejemplos de entrada permanezcan intactos.
+
+## Historia
+
+Este repositorio conserva la historia original de **EditorDeCampos** y ahora incluye una versión ejecutable autónoma. Esta herramienta también forma parte de la [colección HerramientasIntelisis](https://github.com/luisangeltech/HerramientasIntelisis/tree/master/EditorCamposIntelisis).

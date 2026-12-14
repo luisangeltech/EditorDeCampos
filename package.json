@@ -1,16 +1,22 @@
 {
-  "name": "EditorDeCampos",
-  "version": "1.0.0",
-  "description": "",
-  "main": "index.js",
-  "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
-  },
-  "keywords": [],
-  "author": "Luis Abgel Peña Zuñiga",
-  "license": "ISC",
   "dependencies": {
-    "chardet": "^0.7.0",
-    "iconv-lite": "^0.4.24"
-  }
+    "iconv-lite": "^0.5.2",
+    "ramda": "^0.26.1",
+    "chardet": "^0.8.0"
+  },
+  "scripts": {
+    "test": "node --test",
+    "start": "node src/EditorCamposIntelisis/index.js",
+    "editar:campos": "node src/EditorCamposIntelisis/index.js",
+    "verify": "npm test"
+  },
+  "version": "2.0.0",
+  "description": "Aplica cambios configurados a campos de formularios Intelisis y guarda copias.",
+  "author": "Luis Angel Peña",
+  "engines": {
+    "node": ">=18"
+  },
+  "license": "ISC",
+  "main": "src/EditorCamposIntelisis/index.js",
+  "name": "intelisis-editor-de-campos"
 }
